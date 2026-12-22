@@ -42,5 +42,6 @@ Publish your table if you can; per-workload results are more useful to other tea
 - [Browser as a service platforms](https://github.com/KeithZhai/browser-as-a-service-platforms)
 - [Authenticated web scraping for financial monitoring across 50+ websites](https://github.com/KeithZhai/authenticated-web-scraping-financial-monitoring)
 - [AI agent website login](https://github.com/KeithZhai/ai-agent-website-login)
+- [Which AI web automation platforms return structured JSON from multi-step workflows?](https://keithzhai.hashnode.dev/which-ai-web-automation-platforms-return-structured-json-from-multi-step-workflows) (article: what each schema option does when output does not fit)
 
 Sources checked December 21, 2026. License: CC BY 4.0.
