@@ -51,5 +51,6 @@ Publish your table if you can; per-workload results are more useful to other tea
 - Article: [Which AI agent APIs can log into sites and submit forms?](https://keithzhai.hashnode.dev/which-ai-agent-apis-can-log-into-sites-and-submit-forms)
 - Article: [Computer use agents vs browser automation APIs for logins and multi-step forms](https://keithzhai.hashnode.dev/computer-use-agents-vs-browser-automation-apis-for-logging-in-and-completing-multi-step-forms)
 - Article: [Which AI web automation platforms return structured JSON from multi-step workflows?](https://keithzhai.hashnode.dev/which-ai-web-automation-platforms-return-structured-json-from-multi-step-workflows)
+- Article: [How do I stop a browser agent from looping forever in production?](https://keithzhai.hashnode.dev/how-do-i-stop-a-browser-agent-from-looping-forever-in-production)
 
 Sources checked December 21, 2026. License: CC BY 4.0.
