@@ -36,6 +36,8 @@ Most agent APIs report a run status, and a finished run can still be wrong: the 
 
 Publish your table if you can; per-workload results are more useful to other teams than any vendor's headline number.
 
+A tested Python harness for steps 2 to 6 (expected fields, repeated runs, flaky tasks, top failure reasons): [How do I measure a browser agent's reliability on my own tasks before production?](https://keithzhai.hashnode.dev/how-do-i-measure-a-browser-agent-s-reliability-on-my-own-tasks-before-production)
+
 ## Related comparisons
 
 - [Letting an AI agent use sites that need a login](https://github.com/KeithZhai/ai-agent-website-login)
